@@ -1,0 +1,7 @@
+all:
+	gcc -o server_0258 server_0258.c -lcrypt
+
+clean:
+	rm -f server_0258 *.o
+
+

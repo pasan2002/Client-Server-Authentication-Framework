@@ -1,0 +1,9 @@
+# Ignore everything
+*
+
+# Allow specific project files
+!server_0258.c
+!client_0258.py
+!Makefile_0258
+!README.md
+!.gitignore
